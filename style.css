@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #263238;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.profile-card {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header {
+    text-align: center;
+    padding: 20px;
+    background: #2563eb;
+    color: white;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.avatar {
+    width: 85px;
+    height: 85px;
+    background: white;
+    color: #2563eb;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 auto 15px;
+}
+
+.profile-header h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.profile-header p {
+    font-size: 15px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+
+.student-info {
+    display: grid;
+    gap: 12px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 14px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.info-item span {
+    font-weight: bold;
+    color: #475569;
+}
+
+.info-item strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+@media (max-width: 500px) {
+    .profile-card {
+        padding: 18px;
+    }
+
+    .info-item {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .info-item strong {
+        text-align: left;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .profile-card {
+        box-shadow: none;
+    }
+
+    button {
+        display: none;
+    }
+}
